@@ -17,7 +17,7 @@ export const CardAgents = () => {
           <div className="flex flex-col border-dashed border-2 border-divider py-2 px-6 rounded-xl">
             <span className="text-default-900 text-xl font-semibold">
               {" "}
-              {"⭐"}Agents
+              {"⭐"}no Agents
             </span>
           </div>
         </div>
